@@ -1,0 +1,46 @@
+.legenda-custom {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.carousel-indicators .active {
+  background-color: #0affeb;
+}
+
+.col-md-4{
+    color: #faf8f9;
+}
+
+body {
+  background-color: rgb(29, 28, 28);
+}
+
+.navbar {
+  background-color: rgb(36, 35, 35);
+}
+
+.navbar .navbar-brand {
+  color: #24fff4; 
+}
+
+.navbar .nav-link {
+  color: #24fff4; 
+}
+
+.navbar .nav-link:hover {
+  color: #014744;
+}
+h2{
+  color: #014744;
+}
+/* Efeito de levantar nas caixas de texto */
+.caixa-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caixa-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(255, 255, 255, 0.35);
+  background-color: rgb(94, 93, 93);
+}

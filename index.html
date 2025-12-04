@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Carrosel</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="./style.css">
+    </head>
+
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Carrosel das Notícias</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#italia">Itália</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#biblioteca">Starfield Library de Suwon</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#teatro">Lago dos Cisnes</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div id="meuCarrossel" class="carousel carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#meuCarrossel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./img/italia2.jpg" class="d-block w-100" alt="Paisagem">
+                    <div class="carousel-caption legenda">
+                        <a href="#italia" class="text-white h5">Itália</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="./img/biblioteca.png" class="d-block w-100" alt="biblioteca">
+                    <div class="carousel-caption legenda">
+                        <a href="#biblioteca" class="text-white h5">Starfield Library de Suwon</a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="./img/teatro.jpg" class="d-block w-100" alt="Lago Dos Cisnes">
+                    <div class="carousel-caption legenda">
+                        <a href="#teatro" class="text-white h5">Lago dos Cisnes</a>
+                    </div>
+                </div>
+            </div>
+    
+            <button class="carousel-control-prev" type="button" data-bs-target="#meuCarrossel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#meuCarrossel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <div class="container my-5">
+            <div class="row">
+                <div class="col-md-4 caixa-hover" id="italia">
+                    <h2 class="cores">Itália</h2>
+                    <p>EA Itália é famosa por sua história romana e pela comida, mas também guarda fatos curiosos: existe um vilarejo chamado Falciano del Massico onde é proibido morrer porque o cemitério local está cheio; 
+                        a Itália tem a única universidade do mundo dedicada ao sorvete, em Bologna; e Veneza, além dos canais, possui ruas tão estreitas que a menor delas, a Calle Varisco, tem apenas 53 centímetros de largura.</p>
+                </div>
+                <div class="col-md-4 caixa-hover" id="biblioteca">
+                    <h2 class="cores">Maior Bilioteca do Mundo: Starfield Library de Suwon</h2>
+                    <p>EA Starfield Library Suwon, inaugurada em 2024 na Coreia do Sul, fica dentro de um mega-shopping e impressiona pelas estantes gigantes de até 22 metros de altura. Ela ocupa vários andares e mistura 
+                        biblioteca, espaço cultural e ponto turístico. Apesar de ter livros reais, boa parte das prateleiras altas é mais decorativa — o que faz muita gente visitá-la principalmente para fotos e pela arquitetura moderna.</p>
+                </div>
+                <div class="col-md-4 caixa-hover" id="teatro">
+                    <h2 class="cores">Teatro: O Lago dos Cisnes</h2>
+                    <p>O Lago dos Cisnes é um dos balés mais famosos do mundo, com música de Tchaikovsky. A história acompanha Odette, uma princesa transformada em cisne por um feitiço, e Siegfried, um príncipe que se apaixona por ela. O espetáculo 
+                        é conhecido pelas coreografias muito difíceis, especialmente a dança dos “cisnes”, e pelo contraste entre Odette (cisne branco) e Odile (cisne negro). É um dos balés mais apresentados da história e virou símbolo de elegância, 
+                        técnica e drama no teatro. </p>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script src="./script.js"></script>
+
+        <!-- Comentário de Explicação: Eu escolhi usar o " <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" " 
+         porque nele já vem incluso tudo o que precisamos, como por exemplo o dropdowns, tooltips, popovers e modais encontrados no ".bundlde". 
+         Com base nisso, não é necessário usar 3 arquivos separados já que temos 1 arquivo que faz esse trabalho todo e ainda deixa o código 
+         funcional e completo, otimizando assim seu tempo e linhas de códigos -->
+    </body>
+</html>
+
+
